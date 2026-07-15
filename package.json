@@ -1,0 +1,14 @@
+{
+  "name": "demoqa-student-registration-pom-js",
+  "version": "1.0.0",
+  "description": "Playwright + JavaScript POM automation for DemoQA Student Registration Form (Scenario 06)",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}
